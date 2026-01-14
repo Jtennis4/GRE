@@ -1,0 +1,165 @@
+{
+  "lyrics_analysis": {
+    "sentiment": {
+      "label": "negative",
+      "score": -1.0,
+      "positive_words": 0,
+      "negative_words": 1
+    },
+    "themes": {
+      "love": 1,
+      "party": 1,
+      "nostalgia": 1,
+      "social_issues": 1
+    },
+    "complexity": {
+      "level": "moderate",
+      "avg_word_length": 4.29,
+      "avg_line_length": 4.85
+    },
+    "rhyme_scheme": {
+      "pattern": "high",
+      "rhyme_density": 0.849
+    },
+    "repetition": {
+      "score": 0.604,
+      "repeated_phrases": [
+        {
+          "phrase": "Under the city lights, I come alive",
+          "count": 6
+        },
+        {
+          "phrase": "Chorus:",
+          "count": 3
+        },
+        {
+          "phrase": "Dancing through the darkness till I find the light",
+          "count": 3
+        },
+        {
+          "phrase": "Every moment feels like we could fly",
+          "count": 3
+        },
+        {
+          "phrase": "Under the city lights, city lights",
+          "count": 3
+        }
+      ]
+    },
+    "structure": {
+      "type": "standard",
+      "sections_detected": {
+        "verse": 2,
+        "pre-chorus": 2,
+        "chorus": 3,
+        "bridge": 1,
+        "outro": 1
+      },
+      "has_chorus": true,
+      "has_bridge": true,
+      "verse_count": 2
+    },
+    "narrative": {
+      "perspective": "first-person",
+      "tense": "present",
+      "pronoun_counts": {
+        "first_person": 27,
+        "second_person": 0,
+        "third_person": 1
+      }
+    },
+    "figurative_language": {
+      "similes": 0,
+      "metaphors": 0,
+      "personification": 0,
+      "hyperbole": 0,
+      "imagery_count": 0,
+      "figurative_density": "low"
+    },
+    "syllables": {
+      "total_syllables": 356,
+      "avg_syllables_per_word": 1.35
+    },
+    "temporal_analysis": {
+      "focus": "present-oriented",
+      "past_references": 1,
+      "present_references": 3,
+      "future_references": 0
+    },
+    "word_count": 264,
+    "unique_words": 103,
+    "line_count": 53,
+    "vocabulary_richness": 0.39015151515151514
+  },
+  "audio_analysis": {
+    "genre": "pop",
+    "tempo": 128,
+    "duration": 195,
+    "duration_formatted": "3:15",
+    "key": "C",
+    "energy_level": "high",
+    "mood": "energetic"
+  },
+  "trends_analysis": {
+    "trend_alignment_score": 60.0,
+    "alignment_level": "moderate",
+    "insights": [
+      "✓ Genre (pop) is currently trending",
+      "✓ Duration (3:15) is optimal",
+      "○ Reduce repetition to avoid monotony",
+      "○ Consider adding emotional complexity",
+      "✓ Lyrical complexity is appropriate"
+    ],
+    "current_trends": [
+      "mental health",
+      "authenticity",
+      "personal growth",
+      "nostalgia"
+    ]
+  },
+  "feedback": {
+    "commercial_viability": {
+      "score": 63.0,
+      "rating": "moderate",
+      "factors": [
+        "Popular genre (+20)",
+        "Trend alignment (+18)",
+        "Good vocabulary (+15)",
+        "Needs work on hooks (+5)",
+        "Consider emotional balance (+5)"
+      ]
+    },
+    "target_audience": {
+      "primary_age_group": "16-28 (Gen Z / Young Millennials)",
+      "lifestyle_preferences": [
+        "Mainstream listeners",
+        "Radio audience",
+        "Streaming playlists"
+      ],
+      "listening_context": [
+        "Workout playlists",
+        "Party/club",
+        "Road trips"
+      ]
+    },
+    "strengths": [
+      "Clear thematic focus on love",
+      "Strong rhyme structure"
+    ],
+    "areas_for_improvement": [
+      "Reduce repetition to maintain listener interest"
+    ]
+  },
+  "predicted_reception": {
+    "overall_reception": "positive",
+    "description": "Good reception expected within target demographic",
+    "platform_fit": {
+      "spotify_playlists": "high",
+      "apple_music": "high",
+      "radio_airplay": "limited",
+      "tiktok_viral_potential": "high"
+    },
+    "critical_reception": "mixed",
+    "market_positioning": "Album track or genre-focused release"
+  }
+}
