@@ -1,0 +1,105 @@
+{
+  "empowerment": [
+    "empowered",
+    "control",
+    "agency",
+    "autonomy",
+    "self-determination",
+    "confident",
+    "capable",
+    "independent",
+    "voice"
+  ],
+  "barriers": [
+    "obstacle",
+    "barrier",
+    "prevented",
+    "blocked",
+    "hindered",
+    "challenge",
+    "difficulty",
+    "struggle",
+    "unable"
+  ],
+  "support_system": [
+    "support",
+    "helped",
+    "assisted",
+    "encouraged",
+    "facilitated",
+    "guidance",
+    "mentor",
+    "advisor",
+    "colleague",
+    "friend"
+  ],
+  "identity": [
+    "who I am",
+    "identity",
+    "sense of self",
+    "my values",
+    "define myself",
+    "see myself",
+    "belonging",
+    "recognition"
+  ],
+  "coping_strategies": [
+    "cope",
+    "manage",
+    "deal with",
+    "handle",
+    "strategy",
+    "approach",
+    "technique",
+    "method"
+  ],
+  "transformation": [
+    "transform",
+    "evolved",
+    "grew",
+    "development",
+    "progress",
+    "improvement",
+    "shift",
+    "transition"
+  ],
+  "isolation": [
+    "isolated",
+    "alone",
+    "lonely",
+    "disconnected",
+    "separated",
+    "excluded",
+    "alienated"
+  ],
+  "collaboration": [
+    "collaborate",
+    "teamwork",
+    "together",
+    "partnership",
+    "cooperation",
+    "joint",
+    "collective",
+    "shared"
+  ],
+  "wellbeing": [
+    "health",
+    "wellness",
+    "well-being",
+    "self-care",
+    "balance",
+    "mental health",
+    "physical health",
+    "quality of life"
+  ],
+  "communication": [
+    "communicate",
+    "conversation",
+    "discuss",
+    "talk",
+    "listen",
+    "dialogue",
+    "express",
+    "share"
+  ]
+}
