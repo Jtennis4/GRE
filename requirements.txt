@@ -1,4 +1,11 @@
-# Sociology Paper Analyzer - Python Dependencies
+# GRE Study Tools - Python Dependencies
+
+# Core dependencies (using standard library only for basic version)
+# No additional dependencies required for basic text file analysis
+
+# ======================================
+# Sociology Paper Analyzer
+# ======================================
 
 # Optional: For PDF support (uncomment if needed)
 # PyPDF2>=3.0.0
@@ -8,5 +15,24 @@
 # nltk>=3.8.0
 # spacy>=3.7.0
 
-# Core dependencies (using standard library only for basic version)
-# No additional dependencies required for basic text file analysis
+# ======================================
+# Song Analyzer
+# ======================================
+
+# Core analysis works with standard library only
+
+# Optional: For audio file analysis (uncomment if needed)
+# librosa>=0.10.0        # Audio feature extraction
+# pydub>=0.25.0          # Audio file handling
+# mutagen>=1.47.0        # Metadata extraction
+# soundfile>=0.12.0      # Audio file I/O
+
+# Optional: For advanced lyrics analysis (uncomment if needed)
+# nltk>=3.8.0            # Advanced text analysis
+# textblob>=0.17.0       # Enhanced sentiment analysis
+# pronouncing>=0.2.0     # Enhanced rhyme detection
+# syllapy>=0.7.0         # Better syllable counting
+
+# Optional: For music theory analysis (uncomment if needed)
+# music21>=9.1.0         # Music theory and notation
+# librosa>=0.10.0        # Harmonic/melodic analysis
